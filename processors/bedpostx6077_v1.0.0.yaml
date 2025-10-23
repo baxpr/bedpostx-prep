@@ -38,7 +38,7 @@ command:
   args: >-
     bash -c '
     cd /OUTPUTS &&
-    wget https://github.com/VUIIS/bedpostx-prep/archive/refs/tags/v1.0.0.tar.gz &&
+    wget https://github.com/baxpr/bedpostx-prep/archive/refs/tags/v1.0.0.tar.gz &&
     tar -zxf v1.0.0.tar.gz &&
     export PATH=/OUTPUTS/bedpostx-prep-1.0.0/src:\$PATH &&
     pipeline.sh
